@@ -15,6 +15,12 @@ export interface GeneratedCampaign {
   imageUrl?: string; // The base64 data URI
 }
 
+export interface SavedCampaign extends GeneratedCampaign {
+  id: string;
+  createdAt: number;
+  originalRequest: CampaignRequest;
+}
+
 export interface ChatMessage {
   role: 'user' | 'model';
   text: string;
